@@ -26,7 +26,7 @@
                                },
                                {
                                    "layout":  4,
-                                   "buttontext":  "<TextStyle.Green>Getting Started</> & <TextStyle.Red>Critical Notices</>",
+                                   "buttontext":  "<TextStyle.Green>Getting Started</>",
                                    "imageurl":  "https://raw.githubusercontent.com/TwistedBobRoss/TwistedKittens/refs/heads/main/tkglogo3.png",
                                    "content":  [
                                                    {
